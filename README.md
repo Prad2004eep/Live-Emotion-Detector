@@ -1,4 +1,4 @@
-# 🎭 Emotion Detection CNN
+# 🎭 Facial Expression's Emotion Detector 
 
 A comprehensive real-time emotion detection system using Convolutional Neural Networks (CNN) with both desktop and web-based interfaces.
 
