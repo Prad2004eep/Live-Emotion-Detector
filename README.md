@@ -107,10 +107,6 @@ Emotion_Detection_CNN-main/
    npm start
    ```
 
-3. **Access the Application**
-   - Frontend: http://localhost:3000
-   - Backend API: http://localhost:5000
-
 ## 🔧 Configuration
 
 ### Environment Variables
